@@ -75,7 +75,7 @@ export default function RichTextEditor({ value, onChange }) {
   return (
     <div className="bg-white  h-[90vh] flex flex-col">
       {editor && (
-        <div className="flex gap-2 border-b pb-2 mb-2 flex-shrink-0">
+        <div className="flex gap-3 border-b pb-2 mb-2 flex-shrink-0"> 
           <button
             onClick={() => editor.chain().focus().toggleBold().run()}
             className={`px-2 py-1 text-sm rounded ${
